@@ -111,7 +111,7 @@ The bundled demo should produce a three-panel image containing the input, predic
   title  = {Scale-Adaptive and Confidence-Aware Open-Vocabulary Segmentation for High Resolution Remote Sensing Images},
   author = {Shuang Liang and Jingyue Wang and Haotian Sun and Guihu Bai and Hongming Zhu and Shengjie Zhao},
   year   = {2026},
-  note   = {Manuscript submitted to Computers and Geosciences}
+  note   = {Manuscript submitted to Computer Vision and Image Understanding}
 }
 ```
 
